@@ -38,19 +38,22 @@ The application follows a simple and clear user flow:
 
 1. **Home Screen**
    
-![catalog](https://github.com/user-attachments/assets/dfa06f00-c8aa-4bd0-a571-eecd9f19b0df)
+<img width="720" height="1600" alt="image" src="https://github.com/user-attachments/assets/a8b89e47-a8aa-4bb1-aed9-0945f84986bf" />
 
-2. **Twilight Detail Screen**
+3. **Twilight Detail Screen**
    
-![twilight community rev](https://github.com/user-attachments/assets/1607e31c-3d3c-44c7-9a15-de37446a2508)
+<img width="720" height="1600" alt="image" src="https://github.com/user-attachments/assets/eddfd584-63b7-400d-93a8-c3bf97c9e8bc" />
+
 
 3. **Rating Twilight**
    
-![rate](https://github.com/user-attachments/assets/3d9b26ea-f946-48c6-8cec-9791858ec20f)
+<img width="720" height="1600" alt="image" src="https://github.com/user-attachments/assets/2ab53c7c-1d44-43a7-8285-72ee33d91762" />
+
 
 4. **Thilight Detail Screen after a new rating**
    
-![WhatsApp Image 2026-01-12 at 10 48 48](https://github.com/user-attachments/assets/15519d9f-6e84-4246-a1e6-af44550bd93a)
+<img width="720" height="1600" alt="image" src="https://github.com/user-attachments/assets/04b7db06-d052-4fc8-908d-34208074c5ff" />
+
 
 ## Code Explanation
 
